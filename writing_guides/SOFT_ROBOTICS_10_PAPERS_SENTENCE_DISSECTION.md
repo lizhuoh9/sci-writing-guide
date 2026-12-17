@@ -1,5 +1,7 @@
 # *Soft Robotics* 10 篇代表论文逐句拆解与写作套路手册（2018–2026）
 
+**语言 / Language / 언어：** 中文（当前） | [English](./SOFT_ROBOTICS_10_PAPERS_SENTENCE_DISSECTION.en.md) | [한국어](./SOFT_ROBOTICS_10_PAPERS_SENTENCE_DISSECTION.ko.md)
+
 > **语料范围**：从 OpenAlex 检索并分析的 10 篇 *Soft Robotics* 开放获取论文（2018–2026，偏重数值仿真器、超弹性/运动学建模、水下软体、气动驱动与优化设计）。
 > **整理目的**：不使用模糊口号，直接把 10 篇真实论文的 **Abstract、Introduction、Method、Results 与 Discussion/Conclusion** 拆解到**每一句的功能、时态、连接词与英文原句模板**，供改投 *Soft Robotics* 时逐句照抄结构。
 

@@ -1,5 +1,7 @@
 # 教材、课程讲义与专著/书章写作指南
 
+**语言 / Language / 언어：** 中文（当前） | [English](./WRITING_GUIDE_TEXTBOOK_AND_CHAPTERS.en.md) | [한국어](./WRITING_GUIDE_TEXTBOOK_AND_CHAPTERS.ko.md)
+
 > **适用范围**：本科及研究生教材、课程讲义、实验与算法入门手册、跨学科教程、学术专著与编著书章（Book Chapters）。
 > **使用说明**：本指南不使用未解释的写作黑话或参考书简称，所有规则都写成具体操作步骤与正反对照例子，可供作者或任意未读过原书的 AI 直接执行。
 

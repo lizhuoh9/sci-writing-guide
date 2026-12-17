@@ -1,5 +1,7 @@
 # Scientific Writing Guide
 
+**语言 / Language / 언어：** 中文（当前） | [English](./README.en.md) | [한국어](./README.ko.md)
+
 英文科研论文与多体裁学术/工程写作指南集合（以工程与计算/方法类论文为主线，同时覆盖社科论文、技术报告、教材与基金/求职文档）。
 
 ## 核心文档导航

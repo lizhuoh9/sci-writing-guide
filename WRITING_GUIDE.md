@@ -1,5 +1,7 @@
 # 英文科研论文写作指南
 
+**语言 / Language / 언어：** 中文（当前） | [English](./WRITING_GUIDE.en.md) | [한국어](./WRITING_GUIDE.ko.md)
+
 **适用范围与优先级：** 本指南给出英文科研论文写作的默认建议，主要面向工程与方法类研究，不替代目标期刊的作者指南和适用的研究报告规范。规则冲突时，按 **L1 科学准确性、完整报告与可复现性 > L2 目标期刊与报告规范 > L3 写作、叙事与语言建议 > L4 本地工程与协作约定** 执行。除诚信、准确和期刊格式的明确要求外，文中的句数、字数、段落顺序和措辞都可以按研究内容调整。
 
 **依据标签：**
@@ -160,7 +162,10 @@
   - 同一主题集中讲透，不“之字形”穿插；多对象（A 与 B）先讲共性，再逐一收口，不因插图排序写成“B → A → B”。
   - 并列观点用平行句式，切换话题标明对象，指称前后一致（同一类对象沿用同一个名词说法 `[改稿]`）。
   - **段首防日志化：** 连续段落不用同一主语开头，也不连续以工况开头（`At [grid] …` / `In [case] …` / `With [parameter] …`），自查每段前 8 个词。
-  - **遮盖预测测试：** 遮住下一段，仅凭当前段尾与承接句应能大致预判下一段要回答的问题；若全靠小标题硬隔开、彼此不互为问答或因果推进，说明稿件写成了实验清单。
+  - **遮盖预测测试（段内衔接）：** 遮住下一段，仅凭当前段尾与承接句应能大致预判下一段要回答的问题；若全靠小标题硬隔开、彼此不互为问答或因果推进，说明稿件写成了实验清单。
+- **大节之间与跨算例的过渡衔接 `[文献]` `[改稿]`：**
+  - **正例公式（参考 *Soft Robotics* 仿真论文真实开篇）：** **第 $k$ 节的开篇只处理 $k-1 \to k$ 的衔接**，只做两件事——① 用半句短语承接上一节已完成的工作（如 `"With the [X] framework established,"` / `"Having established the formulation,"`）；② 直接按“复杂度递进”或“检验维度拆分”交代**本节自身**的测试分工（如先二维测试、再三维验证），说完即进第一小节。**全文结构导读只放在引言末段，向第 $k+1$ 节的推进只放在第 $k$ 节末尾收束处，绝不在第 $k$ 节一开头提前预告第 $k+1$ 节。** 同节内新增变体或敏感性对照时，首句须点明**该组对照用来从混杂因素中单独剥离哪一个变量**（如 `"To isolate numerical discretization accuracy from constitutive mismatch, we next evaluate..."`）。
+  - **五类禁用坏开头：** ① **倒叙检讨/找补式**（如 `"Omitting A and B in Section 2 concentrates sensitivity in..."` 这类先列前节省了什么、再被动辩解的开头）；② **开头越节剧透下一大节**（如 Section 2 过渡到 Section 3 时开头提前写 `"before modeling X in Section 4"`，硬插 Section 4 既打断 2→3 衔接，又抢走 Section 3 末尾自己的过渡职责）；③ **零过渡硬跳**（`\section{Validation}` 下方直接跳进 `\subsection` 报第一张表或具体尺寸）；④ **目录流水账式**（只写 `"Section 3.1 presents A. Section 3.2 presents B."` 而不交代为何先 A 后 B）；⑤ **万能空洞套话**（如 `"To verify the effectiveness of the proposed method, experiments are carried out."` 这类剥离方法名放任何论文都成立的废话）。
 - **拒绝排错流水账与悬空收尾 `[改稿]`：**
   - 正文只呈现最终成立的论证链，不按排错过程连续反转。排除法解释异常时先一句点明判断（`"This variation stems from A rather than B."`），再给最直接对照。
   - **每段必有唯一结论与原因落点：** 盖住数字后仍能用一句话说出“这一段证明了什么”。结果/诊断段按“现象 → 主因判断与直接证据（或明示未隔离）→ 明确收束”推进，段尾一般落在**原因（按 L1.3 三档）、能力边界或应用意义**之一；不用笼统的 `(see Section V)` 敷衍收尾。
@@ -185,6 +190,7 @@
      - **无逻辑纽带的并列短句（伪因果测试）：** 避免把两句无明示关系的短话并列（如 `"The benchmark error is small. The solver diverges in 3-D."`）。**自检法：在两句间试填 `because`、`although` 或 `so`，填不进或须脑补时必须显式改写逻辑关系。**
      - **刻意对比否定与机械三连排比：** 警惕 `"It is not X, it is Y"` 模板以及无实质区分度的机械三连排比。
      - **空洞重要性贴签词与伪喻体：** 禁用 `crucial`、`pivotal`、`transformative`、`cornerstone`、`connective tissue`、`load-bearing assumption`，直接写清**谁影响了谁、改变了多少、在何条件下失效**。
+     - **严禁把算例对象与 `, respectively, for [Case]` 拖到句末：** 不要写 `"A and B agree with the reference within x% and y%, respectively, for Case 1."` 这类把条件与对象留在句尾的延迟回溯句式；把工况或条件直接放在句首（`"For Case 1, [Method] agrees within x% in A and y% in B."`），并用“量与值紧邻直接配对”替代 `respectively`。
 - **指代、比较与数字自明 `[改稿]`：**
   - 隔着长公式或有多个候选对象时重复名词；差值写明升降方向（`lowers` / `raises`）、参照组与分母；多组对照逐一紧邻配对；`all` 须真实覆盖全部。
   - **每个数自明四要素：** 哪个量、在何处/何时取、相对谁、如何得来（实测、计算或差值）。统计窗口跟着数字走；枚举 `"all four …"` 时读者须能数出是哪四个；同量异值写明各自含义；首次出现 `the reference` 即指明出处 `[n]`。

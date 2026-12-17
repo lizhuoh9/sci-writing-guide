@@ -1,5 +1,7 @@
 # 《How to Use Storytelling in Your Academic Writing》全书写作技巧完全手册
 
+**语言 / Language / 언어：** 中文（当前） | [English](./Pollock_2021_Storytelling_Reading_Guide.en.md) | [한국어](./Pollock_2021_Storytelling_Reading_Guide.ko.md)
+
 > **底本**：Timothy G. Pollock, *How to Use Storytelling in Your Academic Writing: Techniques for Engaging Readers and Successfully Navigating the Writing and Publishing Processes*（Edward Elgar Publishing, 2021，全书 14 章，正文 pp. 1–174）
 > **整理方式**：逐页通读全书 1–174 页后，按“可操作技巧 + 诊断判据 + 原书改写范例 + 页码溯源”提炼成册，供起草、改稿、合著与审稿回复时逐条对照。
 

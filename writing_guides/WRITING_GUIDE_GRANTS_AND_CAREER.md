@@ -1,5 +1,7 @@
 # 基金申请书、研究陈述与学术求职信写作指南
 
+**语言 / Language / 언어：** 中文（当前） | [English](./WRITING_GUIDE_GRANTS_AND_CAREER.en.md) | [한국어](./WRITING_GUIDE_GRANTS_AND_CAREER.ko.md)
+
 > **适用范围**：科研基金申请书（如国家自然科学基金、美国国家科学基金会 NSF、美国国立卫生研究院 NIH、企业/行业资助项目）、教职申请或职称晋升用的研究陈述（Research Statements）、学术求职信（Academic Cover Letters）。
 > **使用说明**：本指南不使用未解释的缩写或写作术语，每一项要求都写明具体做法、正反对照和检查方法，可供作者本人或任意 AI 直接照着撰写和修改。
 
